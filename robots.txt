@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /artikel-1.html
+Allow: /artikel-2.html
+Allow: /artikel-3.html
+Allow: /artikel-4.html
+Allow: /artikel-5.html
+Allow: /style.css
+Allow: /script.js
+Allow: /*.JPG
+
+# Pengecualian keamanan dan parameter sampah
+Disallow: /cgi-bin/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /search
+Disallow: /*?*
+Disallow: /*&*
+Disallow: /*%*
+
+# Jeda pengunduhan agar server tidak kelebihan beban (Opsi Baik untuk SEO Kecepatan)
+Crawl-delay: 10
+
+# Sitemaps resmi yang menunjukkan struktur peta 100% dari web
+Sitemap: https://www.contoh-arungjeram.com/sitemap.xml
